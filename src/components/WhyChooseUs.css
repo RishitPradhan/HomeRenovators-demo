@@ -1,0 +1,49 @@
+.why-us-grid {
+  gap: 2rem;
+}
+
+.reason-card {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  background: var(--color-off-white);
+  border-radius: var(--border-radius-md);
+  transition: all var(--transition-normal);
+  border: 1px solid var(--color-gray-200);
+}
+
+.reason-card:hover {
+  background: var(--color-white);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-5px);
+  border-color: var(--color-orange);
+}
+
+.reason-icon {
+  width: 70px;
+  height: 70px;
+  background: rgba(242, 140, 40, 0.1);
+  color: var(--color-orange);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  transition: all var(--transition-fast);
+}
+
+.reason-card:hover .reason-icon {
+  background: var(--color-orange);
+  color: var(--color-white);
+}
+
+.reason-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+  color: var(--color-charcoal);
+}
+
+.reason-card p {
+  font-size: 0.95rem;
+  color: var(--color-dark-slate);
+  margin: 0;
+}

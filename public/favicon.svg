@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Outer border/base -->
+  <circle cx="50" cy="50" r="48" fill="#222222" />
+  <!-- Stylish premium house outline with orange roof -->
+  <path d="M50 22 L80 48 L70 48 L70 75 L30 75 L30 48 L20 48 Z" fill="#2F3B46" />
+  <path d="M50 18 L85 48 H73 V78 H27 V48 H15 Z" stroke="#F28C28" stroke-width="4" stroke-linejoin="round" />
+  <!-- Minimalist door / geometric detail -->
+  <rect x="44" y="56" width="12" height="22" rx="2" fill="#F28C28" />
+</svg>
